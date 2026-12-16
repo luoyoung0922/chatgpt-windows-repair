@@ -1,0 +1,7 @@
+*.log
+.codex/
+auth.json
+.env
+*.msix
+*.appx
+*.zip
